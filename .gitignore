@@ -1,0 +1,10 @@
+# OS / editor
+.DS_Store
+Thumbs.db
+*.swp
+.idea/
+.vscode/
+
+# scratch / local run artifacts not meant for the repo
+scratch/
+*.local.md
